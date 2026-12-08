@@ -16,6 +16,8 @@ len_p = len(pattern) # 6
 
 distances = {}
 
+# builds dict containing all distances between each points
+# if (r, o) = 1     then    (o, r) = 6 - (r, o) 
 for i in range(len_p):
     char1 = pattern[i]
     for j in range(i, len_p):

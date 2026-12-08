@@ -14,7 +14,8 @@ for el in DATA:
     else:
         count[el] += 1
 
-for el in count.keys():
+
+for el in count:
     if len(res) < 3:
         res.append(el)
 
@@ -25,6 +26,4 @@ for el in count.keys():
             break
 
 
-
-print(res)
 print(res[0] * res[1] * res[2])
