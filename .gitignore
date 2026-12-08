@@ -1,0 +1,8 @@
+# PYTHON
+__pycache__/
+*.pyc/
+.env
+venv/
+
+# OTHER
+.DS_STORE
